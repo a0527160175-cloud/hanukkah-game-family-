@@ -39,13 +39,13 @@ input[type=checkbox]{width:26px;height:26px;margin:2px 0 0;flex:none;accent-colo
   </div>
 </div>
 <script>
-const FILE="files-5350785bf2b6dbfc/game-package.zip",NAME="בימים ההם בזמן הזה - המשחק.zip";
+const FILE="https://drive.google.com/uc?export=download&id=1ScetelBA5Jj2wS0wk1i9i2trx6DoDoXZ";
 const cb=document.getElementById('agree'),dl=document.getElementById('dl'),ok=document.getElementById('ok');
 cb.addEventListener('change',()=>{dl.setAttribute('aria-disabled',cb.checked?'false':'true')});
 dl.addEventListener('click',e=>{
   e.preventDefault();
   if(!cb.checked){cb.focus();return}
-  const a=document.createElement('a');a.href=FILE;a.download=NAME;document.body.appendChild(a);a.click();a.remove();
+  const a=document.createElement('a');a.href=FILE;document.body.appendChild(a);a.click();a.remove();
   ok.style.display='block';
 });
 </script>
